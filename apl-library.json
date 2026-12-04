@@ -1,0 +1,20 @@
+{
+  "name": "pyld",
+  "package": "PyLD",
+  "version": "1.0.0",
+  "title": "مكتبة pyld — مكتبة c14n للغة APL للغة APL",
+  "description": "مكتبة c14n للغة APL. كلمات عربية للغة APL تلف حزمة c14n.",
+  "entry": "pyld_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "PyLD"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyld"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyld"
+}
